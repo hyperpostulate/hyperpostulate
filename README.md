@@ -12,7 +12,8 @@ _Building the digital infrastructure of Turkish banking — architecture, securi
 B.Sc. in **Computer Science & Engineering**, Marmara University.<br>
 Comprehensive, demonstrated development experience with **Java EE** and **Oracle** technologies, in both back-end and front-end.<br>
 Currently working on and interested in **software architecture and development leadership**, with a "servant-leader" mentality.<br>
-M.Sc. dropout, Computer Engineering, Marmara University. B.Sc. student, **Sociology**, Anadolu University.<br>
+M.Sc. dropout, Computer Engineering, Marmara University. <br>
+B.Sc. student, **Sociology**, Anadolu University.<br>
 Academically interested in **wireless & mobile networks**, **vehicular networks**, **digital forensics** and **social network analysis**.
 
 ## ⚙️ Tech Stack
