@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Mesut ORMANLI 👋
+# Mesut ORMANLI
 
 **Digital Solutions & Security Leader @ Şekerbank**<br>
 _Building the digital infrastructure of Turkish banking — architecture, security and engineering leadership._
